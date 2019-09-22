@@ -2,40 +2,10 @@
 *REMINDER: these need to be revised as not all elements of URN are represented in TURN. Also, we will need Prof. Mussbacher's confirmation for each element.*
 
 ## Contents
+* TGRL Features
 * TUCM Features
-  * UCMmap
-  * PathNode
-  * NodeConnection
-  * RespRef
-  * StartPoint
-  * FailureKind
-  * EndPoint
-  * OrFork
-  * OrJoin
-  * AndFork
-  * AndJoin
-  * EmptyPoint
-  * WaitingPlace
-  * Timer
-  * WaitKind
-  * FailurePoint
-  * Connect
-  * Stub
-  * PluginBinding
-  * InBinding
-  * OutBinding
-  * ComponentType
-  * ComponentKind
-  * ComponentRef
-  * ComponentBinding
-  * ScenarioGroup
-  * ScenarioDef
-  * Initialization
-  * Variable
-  * EnumerationType
-  * DatatypeKind
-  * DirectionArrow
-  * Comment
+
+## TGRL Features
 
 ## TUCM Features
 
